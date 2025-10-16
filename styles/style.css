@@ -1,0 +1,58 @@
+body{
+margin-right: auto;
+margin-left: auto;
+background-color: rgb(255, 255, 255);
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#tituloPagina{
+text-align: center;
+    background-color: rgb(194, 190, 186);
+    img{
+        width: 100%;
+        z-index: -1;
+    }
+}
+
+header{
+    background-color: rgb(61, 69, 107);
+    text-align: center;
+    a{
+        height: inherit;
+        display: inline-block;
+        color: rgb(0, 0, 0);
+        padding: 5px 150px 5px 150px;
+        margin-left: 10px;
+        text-decoration: none;
+        font-size: 50px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        
+    }
+
+    a:hover{
+    background-color: black;
+    color: white;
+    }
+}
+
+
+#textbox{
+    border: 1px solid black;
+    padding: 10px 10px 10px 10px;
+    margin: 10px 10px 10px 10px;
+    text-align: justify;
+}
+
+#copy{
+    text-align: center;
+}
+
+footer{
+    background-color: rgb(61, 69, 107);
+    text-align: center;
+    padding:1px 0px 1px 0px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
